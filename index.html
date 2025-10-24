@@ -1,0 +1,227 @@
+{\rtf1\fbidis\ansi\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset0 Calibri;}{\f1\fnil\fcharset178 Calibri;}{\f2\fnil Calibri;}{\f3\fnil\fcharset1 Segoe UI Symbol;}{\f4\fnil\fcharset1 Segoe UI Symbol;}}
+{\*\generator Riched20 10.0.14393}\viewkind4\uc1 
+\pard\ltrpar\sa200\sl276\slmult1\f0\fs22\lang9 <!DOCTYPE ht>\par
+<html lang="ar" dir="rtl">\par
+<head>\par
+<meta charset="UTF-8">\par
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\par
+<title>\f1\rtlch\lang3073\'c7\'e1\'ca\'cd\'de\'de \'c7\'e1\'d0\'df\'ed \'c8\'c7\'e1\'d5\'e6\'ca \'c3\'e6 \'c7\'e1\'df\'ca\'c7\'c8\'c9\f0\ltrch\lang1033 </title>\par
+<style>\par
+  * \{ box-sizing: border-box; \}\par
+  body \{\par
+    margin: \f1\rtlch\lang3073 0\f0\ltrch\lang1033 ;\par
+    font-family: "Cairo", sans-serif;\par
+    background: radial-gradient(circle at center, #\f1\rtlch\lang3073 0\f0\ltrch\lang1033 f\f1\rtlch\lang3073 172\f0\ltrch\lang1033 a, #\f1\rtlch\lang3073 1\f0\ltrch\lang1033 e\f1\rtlch\lang3073 3\f0\ltrch\lang1033 a\f1\rtlch\lang3073 8\f0\ltrch\lang1033 a);\par
+    color: white;\par
+    display: flex;\par
+    align-items: center;\par
+    justify-content: center;\par
+    height: \f1\rtlch\lang3073 100\f0\ltrch\lang1033 vh;\par
+    overflow: hidden;\par
+  \}\par
+  .container \{\par
+    text-align: center;\par
+    animation: fadeIn \f1\rtlch\lang3073 1\f0\ltrch\lang1033 s ease forwards;\par
+  \}\par
+  h\f1\rtlch\lang3073 1 \f0\ltrch\lang1033\{\par
+    font-size: \f1\rtlch\lang3073 38\f0\ltrch\lang1033 px;\par
+    margin-bottom: \f1\rtlch\lang3073 25\f0\ltrch\lang1033 px;\par
+    text-shadow: \f1\rtlch\lang3073 0 0 15\f0\ltrch\lang1033 px #\f1\rtlch\lang3073 3\f0\ltrch\lang1033 b\f1\rtlch\lang3073 82\f0\ltrch\lang1033 f\f1\rtlch\lang3073 6\f0\ltrch\lang1033 ;\par
+  \}\par
+  button \{\par
+    margin: \f1\rtlch\lang3073 10\f0\ltrch\lang1033 px;\par
+    padding: \f1\rtlch\lang3073 15\f0\ltrch\lang1033 px \f1\rtlch\lang3073 35\f0\ltrch\lang1033 px;\par
+    font-size: \f1\rtlch\lang3073 20\f0\ltrch\lang1033 px;\par
+    border: none;\par
+    border-radius: \f1\rtlch\lang3073 50\f0\ltrch\lang1033 px;\par
+    background: linear-gradient(\f1\rtlch\lang3073 90\f0\ltrch\lang1033 deg, #\f1\rtlch\lang3073 22\f0\ltrch\lang1033 d\f1\rtlch\lang3073 3\f0\ltrch\lang1033 ee, #\f1\rtlch\lang3073 3\f0\ltrch\lang1033 b\f1\rtlch\lang3073 82\f0\ltrch\lang1033 f\f1\rtlch\lang3073 6\f0\ltrch\lang1033 );\par
+    color: white;\par
+    cursor: pointer;\par
+    transition: transform \f1\rtlch\lang3073 0.3\f0\ltrch\lang1033 s, box-shadow \f1\rtlch\lang3073 0.3\f0\ltrch\lang1033 s;\par
+  \}\par
+  button:hover \{\par
+    transform: scale(\f1\rtlch\lang3073 1.1\f0\ltrch\lang1033 );\par
+    box-shadow: \f1\rtlch\lang3073 0 0 20\f0\ltrch\lang1033 px #\f1\rtlch\lang3073 22\f0\ltrch\lang1033 d\f1\rtlch\lang3073 3\f0\ltrch\lang1033 ee;\par
+  \}\par
+  input \{\par
+    padding: \f1\rtlch\lang3073 12\f0\ltrch\lang1033 px;\par
+    font-size: \f1\rtlch\lang3073 18\f0\ltrch\lang1033 px;\par
+    border-radius: \f1\rtlch\lang3073 10\f0\ltrch\lang1033 px;\par
+    border: none;\par
+    text-align: center;\par
+    width: \f1\rtlch\lang3073 200\f0\ltrch\lang1033 px;\par
+    margin-top: \f1\rtlch\lang3073 10\f0\ltrch\lang1033 px;\par
+  \}\par
+  .hidden \{ display: none; \}\par
+  .reply \{\par
+    font-size: \f1\rtlch\lang3073 30\f0\ltrch\lang1033 px;\par
+    opacity: \f1\rtlch\lang3073 0\f0\ltrch\lang1033 ;\par
+    animation: boom \f1\rtlch\lang3073 1\f0\ltrch\lang1033 s forwards;\par
+  \}\par
+  @keyframes boom \{\par
+    0% \{ transform: scale(\f1\rtlch\lang3073 0.5\f0\ltrch\lang1033 ) rotate(-\f1\rtlch\lang3073 10\f0\ltrch\lang1033 deg); opacity: \f1\rtlch\lang3073 0\f0\ltrch\lang1033 ; \}\par
+    100% \{ transform: scale(\f1\rtlch\lang3073 1.3\f0\ltrch\lang1033 ) rotate(\f1\rtlch\lang3073 10\f0\ltrch\lang1033 deg); opacity: \f1\rtlch\lang3073 1\f0\ltrch\lang1033 ; text-shadow: \f1\rtlch\lang3073 0 0 30\f0\ltrch\lang1033 px #f\f1\rtlch\lang3073 87171\f0\ltrch\lang1033 ; \}\par
+  \}\par
+  @keyframes fadeIn \{\par
+    from \{ opacity: \f1\rtlch\lang3073 0\f0\ltrch\lang1033 ; transform: scale(\f1\rtlch\lang3073 0.8\f0\ltrch\lang1033 ); \}\par
+    to \{ opacity: \f1\rtlch\lang3073 1\f0\ltrch\lang1033 ; transform: scale(\f1\rtlch\lang3073 1\f0\ltrch\lang1033 ); \}\par
+  \}\par
+  .voice-box \{\par
+    background: rgba(\f1\rtlch\lang3073 0,0,0,0.4\f0\ltrch\lang1033 );\par
+    border-radius: \f1\rtlch\lang3073 20\f0\ltrch\lang1033 px;\par
+    padding: \f1\rtlch\lang3073 25\f0\ltrch\lang1033 px;\par
+    border: \f1\rtlch\lang3073 2\f0\ltrch\lang1033 px solid #\f1\rtlch\lang3073 22\f0\ltrch\lang1033 d\f1\rtlch\lang3073 3\f0\ltrch\lang1033 ee;\par
+    box-shadow: \f1\rtlch\lang3073 0 0 25\f0\ltrch\lang1033 px #\f1\rtlch\lang3073 22\f0\ltrch\lang1033 d\f1\rtlch\lang3073 3\f0\ltrch\lang1033 ee;\par
+    animation: pulse \f1\rtlch\lang3073 1.5\f0\ltrch\lang1033 s infinite alternate;\par
+  \}\par
+  @keyframes pulse \{\par
+    from \{ box-shadow: \f1\rtlch\lang3073 0 0 10\f0\ltrch\lang1033 px #\f1\rtlch\lang3073 22\f0\ltrch\lang1033 d\f1\rtlch\lang3073 3\f0\ltrch\lang1033 ee; \}\par
+    to \{ box-shadow: \f1\rtlch\lang3073 0 0 30\f0\ltrch\lang1033 px #\f1\rtlch\lang3073 60\f0\ltrch\lang1033 a\f1\rtlch\lang3073 5\f0\ltrch\lang1033 fa; \}\par
+  \}\par
+</style>\par
+</head>\par
+<body>\par
+\par
+<div class="container" id="stage\f1\rtlch\lang3073 1\f0\ltrch\lang1033 ">\par
+  <h\f1\rtlch\lang3073 1\f0\ltrch\lang1033 >\f1\rtlch\lang3073\'e5\'e1 \'c3\'e4\'ca \'da\'e3\'d1\'e6\'bf\f0\ltrch\lang1033 </h\f1\rtlch\lang3073 1\f0\ltrch\lang1033 >\par
+  <button id="yesBtn">\f1\rtlch\lang3073\'e4\'da\'e3\f2\ltrch  \f3\u9989?\f0\lang1033 </button>\par
+  <button id="noBtn">\f1\rtlch\lang3073\'e1\'c7\f2\ltrch  \f3\u10060?\f0\lang1033 </button>\par
+</div>\par
+\par
+<div class="container hidden" id="birthStage">\par
+  <h1>\f4\u-10180?\u-8318?\f2  \f1\rtlch\lang3073\'c7\'df\'ca\'c8 \'ca\'c7\'d1\'ed\'ce \'e3\'ed\'e1\'c7\'cf\'df \'c8\'cf\'e6\'e4 \'dd\'e6\'c7\'d5\'e1\f0\ltrch\lang1033 </h\f1\rtlch\lang3073 1\f0\ltrch\lang1033 >\par
+  <input type="text" id="birthInput" placeholder="\f1\rtlch\lang3073\'e3\'cb\'e1\'c7\'f0: 2762013\f0\ltrch\lang1033 ">\par
+  <button id="birthBtn">\f1\rtlch\lang3073\'c5\'d1\'d3\'c7\'e1\f0\ltrch\lang1033 </button>\par
+</div>\par
+\par
+<div class="container hidden" id="voiceStage">\par
+  <h\f1\rtlch\lang3073 1\f0\ltrch\lang1033 >\f4\lang3073\u-10180?\u-8284?\f2\lang1033  \f1\rtlch\lang3073\'de\'e1 \'c7\'e1\'cc\'e3\'e1\'c9 \'c7\'e1\'ca\'c7\'e1\'ed\'c9 \'c8\'d5\'e6\'ca \'e6\'c7\'d6\'cd\f0\ltrch\lang1033 </h\f1\rtlch\lang3073 1\f0\ltrch\lang1033 >\par
+  <div class="voice-box">\par
+    <p>\f4\lang3073\u-10179?\u-8733?\u-497?\f2\lang1033  \f0 "\f1\rtlch\lang3073\'c7\'e4\'ca \'e3\'d4 \'e5\'c7\'e3\'e3\'e4\'ed\f0\ltrch\lang1033 "</p>\par
+    <button id="startVoiceBtn">\f1\rtlch\lang3073\'c7\'c8\'cf\'c3 \'c7\'e1\'ca\'d3\'cc\'ed\'e1\f0\ltrch\lang1033 </button>\par
+    <p id="voiceStatus">\f1\rtlch\lang3073\'dd\'ed \'c7\'e4\'ca\'d9\'c7\'d1\'df\f0\ltrch\lang1033 ...</p>\par
+  </div>\par
+  <div id="textBackup" class="hidden">\par
+    <h\f1\rtlch\lang3073 2\f4\ltrch\u9997?\u-497?\f2\lang1033  \f1\rtlch\lang3073\'c7\'df\'ca\'c8 \'c8\'cf\'e1\'f0\'c7 \'e3\'e4 \'c7\'e1\'df\'e1\'c7\'e3\f0\ltrch\lang1033 </h\f1\rtlch\lang3073 2\f0\ltrch\lang1033 >\par
+    <input type="text" id="backupInput" placeholder="\f1\rtlch\lang3073\'c7\'df\'ca\'c8 \'c3\'e4\'c7 \'c2\'d3\'dd\f0\ltrch\lang1033 ">\par
+    <button id="backupBtn">\f1\rtlch\lang3073\'ca\'cd\'de\'de\f0\ltrch\lang1033 </button>\par
+  </div>\par
+</div>\par
+\par
+<div class="container hidden" id="finalStage">\par
+  <h\f1\rtlch\lang3073 1\f0\ltrch\lang1033 >\f4\lang3073\u-10179?\u-9068?\f2\lang1033  \f1\rtlch\lang3073\'e3\'d4 \'e3\'d3\'c7\'e3\'cd\'df\f0\ltrch\lang1033 </h\f1\rtlch\lang3073 1\f0\ltrch\lang1033 >\par
+  <button id="apologizeBtn">\f1\rtlch\lang3073\'e5\'ca\'c3\'d3\'dd\f2\ltrch  \f4\u-10179?\u-8684?\f0\lang1033 </button>\par
+  <button id="seeYouBtn">\f1\rtlch\lang3073\'df\'d3\'e3\'df \'ed\'c7\'e1\'c7\f2\ltrch  \f4\u-10179?\u-8689?\f0\lang1033 </button>\par
+  <div id="replyBox"></div>\par
+</div>\par
+\par
+<script>\par
+  const yesBtn = document.getElementById("yesBtn");\par
+  const noBtn = document.getElementById("noBtn");\par
+  const stage1 = document.getElementById("stage1");\par
+  const birthStage = document.getElementById("birthStage");\par
+  const birthInput = document.getElementById("birthInput");\par
+  const birthBtn = document.getElementById("birthBtn");\par
+  const voiceStage = document.getElementById("voiceStage");\par
+  const startVoiceBtn = document.getElementById("startVoiceBtn");\par
+  const voiceStatus = document.getElementById("voiceStatus");\par
+  const textBackup = document.getElementById("textBackup");\par
+  const backupInput = document.getElementById("backupInput");\par
+  const backupBtn = document.getElementById("backupBtn");\par
+  const finalStage = document.getElementById("finalStage");\par
+  const replyBox = document.getElementById("replyBox");\par
+\par
+  let voiceAttempts = 0;\par
+\par
+  yesBtn.onclick = () => \{\par
+    stage1.classList.add("hidden");\par
+    birthStage.classList.remove("hidden");\par
+  \};\par
+\par
+  noBtn.onclick = () => \{\par
+    stage1.classList.add("hidden");\par
+    birthStage.classList.remove("hidden");\par
+  \};\par
+\par
+  birthBtn.onclick = () => \{\par
+    if (birthInput.value.trim() === "2762013") \{\par
+      birthStage.classList.add("hidden");\par
+      voiceStage.classList.remove("hidden");\par
+    \} else \{\par
+      alert("\f3\u10060?\f2  \f1\rtlch\lang3073\'ca\'c7\'d1\'ed\'ce \'ce\'c7\'d8\'c6\f0\ltrch\lang1033 !");\par
+    \}\par
+  \};\par
+\par
+  // \f4\lang3073\u-10180?\u-8284?\f2\lang1033  \f1\rtlch\lang3073\'c7\'e1\'ca\'da\'d1\'dd \'da\'e1\'ec \'c7\'e1\'d5\'e6\'ca\f0\ltrch\lang1033\par
+  startVoiceBtn.onclick = () => \{\par
+    if (!('webkitSpeechRecognition' in window || 'SpeechRecognition' in window)) \{\par
+      alert("\f1\rtlch\lang3073\'c7\'e1\'e3\'ca\'d5\'dd\'cd \'e1\'c7 \'ed\'cf\'da\'e3 \'c7\'e1\'ca\'da\'d1\'dd \'da\'e1\'ec \'c7\'e1\'d5\'e6\'ca\f2\ltrch  \f4\u-10180?\u-8295?\u-497?\f0\lang1033 ");\par
+      return;\par
+    \}\par
+\par
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;\par
+    const recognition = new SpeechRecognition();\par
+    recognition.lang = "ar-EG";\par
+    recognition.interimResults = false;\par
+    recognition.maxAlternatives = 3;\par
+\par
+    voiceStatus.textContent = "\f4\u-10180?\u-8281?\f2  \f1\rtlch\lang3073\'cc\'c7\'d1\'ed \'c7\'e1\'c7\'d3\'ca\'e3\'c7\'da... \'de\'e1: \'c7\'e4\'ca \'e3\'d4 \'e5\'c7\'e3\'e3\'e4\'ed\f0\ltrch\lang1033 ";\par
+    startVoiceBtn.disabled = true;\par
+\par
+    recognition.start();\par
+\par
+    recognition.onresult = (event) => \{\par
+      const transcript = event.results[\f1\rtlch\lang3073 0\f0\ltrch\lang1033 ][\f1\rtlch\lang3073 0\f0\ltrch\lang1033 ].transcript.trim();\par
+      voiceStatus.innerHTML = `\f3\lang3073\u9989?\f2\lang1033  \f1\rtlch\lang3073\'d3\'e3\'da\'ca\f0\ltrch\lang1033 : "$\{transcript\}"`;\par
+\par
+      if (transcript.includes("\f1\rtlch\lang3073\'e3\'d4 \'e5\'c7\'e3\'e3\'e4\'ed\f0\ltrch\lang1033 ") || transcript.includes("\f1\rtlch\lang3073\'c7\'e4\'ca \'e3\'d4 \'e5\'c7\'e3\'e3\'e4\'ed\f0\ltrch\lang1033 ")) \{\par
+        setTimeout(() => \{\par
+          voiceStage.classList.add("hidden");\par
+          finalStage.classList.remove("hidden");\par
+          document.body.style.background = "radial-gradient(circle, #\f1\rtlch\lang3073 991\f0\ltrch\lang1033 b\f1\rtlch\lang3073 1\f0\ltrch\lang1033 b, #\f1\rtlch\lang3073 000\f0\ltrch\lang1033 )";\par
+        \}, \f1\rtlch\lang3073 1500\f0\ltrch\lang1033 );\par
+      \} else \{\par
+        voiceAttempts++;\par
+        if (voiceAttempts >= \f1\rtlch\lang3073 2\f0\ltrch\lang1033 ) \{\par
+          voiceStatus.innerHTML += "<br>\f4\lang3073\u-10180?\u-8284?\f2\lang1033  \f1\rtlch\lang3073\'c7\'e1\'d5\'e6\'ca \'db\'ed\'d1 \'e6\'c7\'d6\'cd\'a1 \'ed\'e3\'df\'e4\'df \'c7\'e1\'df\'ca\'c7\'c8\'c9 \'c8\'cf\'e1\'f0\'c7 \'e3\'e4 \'d0\'e1\'df\f0\ltrch\lang1033 .";\par
+          textBackup.classList.remove("hidden");\par
+        \} else \{\par
+          voiceStatus.innerHTML += "<br>\f3\lang3073\u10060?\f2\lang1033  \f1\rtlch\lang3073\'c7\'e1\'cc\'e3\'e1\'c9 \'db\'ed\'d1 \'d5\'cd\'ed\'cd\'c9\'a1 \'cd\'c7\'e6\'e1 \'e3\'d1\'c9 \'c3\'ce\'d1\'ec\f0\ltrch\lang1033 .";\par
+          startVoiceBtn.disabled = false;\par
+        \}\par
+      \}\par
+    \};\par
+\par
+    recognition.onerror = () => \{\par
+      voiceAttempts++;\par
+      voiceStatus.textContent = "\f3\lang3073\u10060?\f2\lang1033  \f1\rtlch\lang3073\'e1\'e3 \'ed\'ca\'e3 \'d3\'e3\'c7\'da\'df \'c8\'d4\'df\'e1 \'d5\'cd\'ed\'cd\'a1 \'cd\'c7\'e6\'e1 \'e3\'cc\'cf\'cf\'f0\'c7\f0\ltrch\lang1033 .";\par
+      startVoiceBtn.disabled = false;\par
+      if (voiceAttempts >= \f1\rtlch\lang3073 2\f0\ltrch\lang1033 ) \{\par
+        textBackup.classList.remove("hidden");\par
+      \}\par
+    \};\par
+  \};\par
+\par
+  //\f4\lang3073\u9997?\u-497?\f2\lang1033  \f1\rtlch\lang3073\'ca\'cd\'de\'de \'c8\'c7\'e1\'df\'ca\'c7\'c8\'c9\f0\ltrch\lang1033\par
+  backupBtn.onclick = () => \{\par
+    if (backupInput.value.trim() === "\f1\rtlch\lang3073\'c3\'e4\'c7 \'c2\'d3\'dd\f0\ltrch\lang1033 " || backupInput.value.trim() === "\f1\rtlch\lang3073\'c7\'e4\'c7 \'c7\'d3\'dd\f0\ltrch\lang1033 ") \{\par
+      voiceStage.classList.add("hidden");\par
+      finalStage.classList.remove("hidden");\par
+      document.body.style.background = "radial-gradient(circle, #\f1\rtlch\lang3073 991\f0\ltrch\lang1033 b\f1\rtlch\lang3073 1\f0\ltrch\lang1033 b, #\f1\rtlch\lang3073 000\f0\ltrch\lang1033 )";\par
+    \} else \{\par
+      alert("\f3\lang3073\u10060?\f2\lang1033  \f1\rtlch\lang3073\'e1\'c7\'d2\'e3 \'ca\'df\'ca\'c8: \'c3\'e4\'c7 \'c2\'d3\'dd\f0\ltrch\lang1033 ");\par
+    \}\par
+  \};\par
+\par
+  document.getElementById("apologizeBtn").onclick = () => \{\par
+    replyBox.innerHTML = "<div class='reply'>\f4\lang3073\u-10179?\u-8688?\f2\lang1033  \f1\rtlch\lang3073\'e6\'c3\'e4\'c7 \'e1\'c7\f0\ltrch\lang1033 ...</div>";\par
+  \};\par
+  document.getElementById("seeYouBtn").onclick = () => \{\par
+    replyBox.innerHTML = "<div class='reply'>\f4\lang3073\u-10179?\u-9048?\f1\rtlch\'ed\'e4\'da\'e1 \'cf\'ed\'e4 \'c7\'e3\'df \'ed\'c7 \'c7\'c8\'e4 \'c7\'e1\'e3\'ca\'e4\'c7\'df\'e5\f0\ltrch\lang1033 !</div>";\par
+  \};\par
+</script>\par
+\par
+</body>\par
+</html>ml\lang9\par
+}
+ 
